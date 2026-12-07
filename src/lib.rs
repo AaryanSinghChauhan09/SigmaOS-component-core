@@ -36,7 +36,9 @@ impl fmt::Display for ComponentError {
 }
 impl std::error::Error for ComponentError {}
 impl From<std::io::Error> for ComponentError {
-    fn from(e: std::io::Error) -> Self { Self::Io(e) }
+    fn from(e: std::io::Error) -> Self {
+        Self::Io(e)
+    }
 }
 
 pub type ComponentResult<T> = Result<T, ComponentError>;
@@ -62,17 +64,33 @@ mod tests {
 
     /// Reference implementation proving the trait is object-safe and usable
     /// polymorphically (dependency inversion).
-    struct Dummy { ready: bool }
+    struct Dummy {
+        ready: bool,
+    }
     impl Dummy {
-        fn new() -> Self { Self { ready: false } }
+        fn new() -> Self {
+            Self { ready: false }
+        }
     }
     impl ComponentLifecycle for Dummy {
-        fn init(&mut self) -> ComponentResult<()> { self.ready = true; Ok(()) }
-        fn run(&self) -> ComponentResult<()> {
-            if self.ready { Ok(()) } else { Err(ComponentError::NotReady) }
+        fn init(&mut self) -> ComponentResult<()> {
+            self.ready = true;
+            Ok(())
         }
-        fn shutdown(&mut self) -> ComponentResult<()> { self.ready = false; Ok(()) }
-        fn is_ready(&self) -> bool { self.ready }
+        fn run(&self) -> ComponentResult<()> {
+            if self.ready {
+                Ok(())
+            } else {
+                Err(ComponentError::NotReady)
+            }
+        }
+        fn shutdown(&mut self) -> ComponentResult<()> {
+            self.ready = false;
+            Ok(())
+        }
+        fn is_ready(&self) -> bool {
+            self.ready
+        }
     }
 
     #[test]

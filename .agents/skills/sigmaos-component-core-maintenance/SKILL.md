@@ -1,6 +1,6 @@
 ---
 name: sigmaos-component-core-maintenance
-description: Maintain SigmaOS-component-core (system): Shared ComponentLifecycle contract + ComponentError for SigmaOS service components
+description: "Maintain SigmaOS-component-core (system): Shared ComponentLifecycle contract + ComponentError for SigmaOS service components"
 ---
 
 # SigmaOS-component-core Maintenance & Parity Skill

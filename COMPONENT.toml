@@ -1,6 +1,6 @@
 [component]
 name = "sigmaos-component-core"
-description = "Shared ComponentLifecycle contract + ComponentError for SigmaOS service components"
+description = "Shared lifecycle contract for SigmaOS **service** components. Implements"
 version = "0.1.0"
 
 [contract]

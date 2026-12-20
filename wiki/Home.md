@@ -1,6 +1,6 @@
 # SigmaOS-component-core
 
-Shared ComponentLifecycle contract + ComponentError for SigmaOS service components
+Shared lifecycle contract for SigmaOS **service** components. Implements.
 
 ## Overview
 

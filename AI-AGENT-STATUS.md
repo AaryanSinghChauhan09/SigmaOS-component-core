@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-component-core
 - **Description:** Shared lifecycle contract for SigmaOS **service** components. Implements
-- **Implementation:** Rust crate — 2 source file(s), ~176 LOC
+- **Implementation:** Rust — 2 source file(s), ~176 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs(component): replace templated COMPONENT.toml description with real component description (2026-12-20)
+- **Last commit:** docs(skill): fill maintenance status fields from STATUS.md (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status

@@ -6,7 +6,7 @@ Shared lifecycle contract for SigmaOS **service** components. Implements
 
 SigmaOS-component-core is a SigmaOS component. 
 
-**Provides:** `ComponentLifecycle` `ComponentError` `ComponentResult`
+**Provides:** `ComponentLifecycle`, `ComponentError`, `ComponentResult`
 
 **Depends on:** (none)
 

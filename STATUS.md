@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Shared ComponentLifecycle contract + ComponentError for SigmaOS service components
+- **Description:** Shared lifecycle contract for SigmaOS **service** components. Implements
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `sigmaos-component-core` · Version `0.1.0` · Kind `component_contract` · Category `System Services`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

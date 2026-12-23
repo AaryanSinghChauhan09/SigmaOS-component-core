@@ -8,5 +8,5 @@ provides = ["ComponentLifecycle", "ComponentError", "ComponentResult"]
 depends_on = []
 
 [maturity]
-level = "stable"
+status = "Stable"
 tested = true

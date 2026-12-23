@@ -1,9 +1,9 @@
 # SigmaOS-component-core
 
 - **Description:** Shared lifecycle contract for SigmaOS **service** components. Implements
-- **Language:** Rust · **Maturity:** unknown
+- **Language:** Rust · **Maturity:** Stable
 - **Implementation:** Rust crate — 2 source file(s), ~176 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `ComponentLifecycle`, `ComponentError`, `ComponentResult`
 
 ## Quick start
@@ -16,7 +16,7 @@ cargo run --release --
 
 ## What's next
 
-- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## Build & Test

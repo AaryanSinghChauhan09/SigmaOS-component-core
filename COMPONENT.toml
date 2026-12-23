@@ -1,6 +1,7 @@
 [component]
 name = "sigmaos-component-core"
 description = "Shared lifecycle contract for SigmaOS **service** components. Implements"
+license = "GPL-3.0-or-later"
 version = "0.1.0"
 
 [contract]
